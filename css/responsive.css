@@ -1,0 +1,116 @@
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets and smaller screens */
+
+@media (max-width: 768px) {
+
+    /* Navigation */
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px 25px;
+    }
+
+    /* Hero section */
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    /* Profile section */
+
+    .profile-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    /* Blog cards */
+
+    .blog-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Single post */
+
+    .single-post {
+        margin: 40px auto;
+        padding: 0 18px;
+    }
+
+    .post-header h1 {
+        font-size: 30px;
+    }
+
+    .post-featured-image img {
+        max-height: 350px;
+    }
+
+    .post-body {
+        font-size: 16px;
+    }
+}
+
+
+/* Smaller mobile screens */
+
+@media (max-width: 480px) {
+
+    /* Navigation */
+
+    .logo a {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    /* Hero section */
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    /* Section headings */
+
+    .blog-section h2,
+    .social-section h2,
+    .contact-section h2 {
+        font-size: 24px;
+    }
+
+    /* Single post */
+
+    .post-header h1 {
+        font-size: 25px;
+    }
+
+    .post-body h2 {
+        font-size: 21px;
+    }
+
+    .post-featured-image img {
+        max-height: 250px;
+    }
+
+    .post-not-found h1 {
+        font-size: 25px;
+    }
+}
